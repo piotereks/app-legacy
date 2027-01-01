@@ -9,3 +9,4 @@ Allow: /genealogy/
 # All other crawlers are disallowed from the genealogy folder
 User-agent: *
 Disallow: /genealogy/
+Disallow: /legacy/
